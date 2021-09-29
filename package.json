@@ -4,10 +4,10 @@
   "description": "Y2S2 IT Project 2021 -> Online Pharmaceutical Ordering System",
   "main": "index.js",
   "scripts": {
-    "dev": "node Server.js",
+    "dev": "node init && node Server.js",
     "server": "nodemon Server.js",
     "client": "npm start --prefix frontend",
-    "start": "concurrently \"npm run server\" \"npm run client\""
+    "start": "node init && concurrently \"npm run server\" \"npm run client\""
   },
   "author": "Kavisha",
   "license": "ISC",
